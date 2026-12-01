@@ -110,7 +110,7 @@ Most importantly, I became more comfortable understanding how individual PowerSh
 
 For a more detailed explanation of the exercise, including my approach, command breakdowns, and screenshots of the results, check out the accompanying blog post:
 
-[PowerShell 101: Filter a Directory Export](YOUR-BLOG-URL-HERE)
+[PowerShell 101: Filter a Directory Export](https://www.hilaryrobles.com/blog/powershell-101-filter-a-directory-export)
 
 ## 📚 References & Resources
 
