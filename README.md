@@ -25,7 +25,7 @@ Rather than manually reviewing the CSV file, I used PowerShell to import the dat
 |------|---------|
 | PowerShell | Importing, filtering, and exporting directory data |
 | CSV | Storing sample directory information and report output |
-| Windows | PowerShell execution environment |
+| Visual Studio Code | Writing and executing PowerShell scripts |
 
 ## 📋 Scenario
 
